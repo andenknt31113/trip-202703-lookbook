@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>新婚旅行、1週間の船なら</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="新婚旅行、1週間の船なら">
+<meta property="og:description" content="船は3つ。別々に選んで、最後に答え合わせ。">
+<meta property="og:image" content="https://ofcoptimizer.com/trip-202703-lookbook/img/ship_med.jpg">
+<link rel="stylesheet" href="./base.css?v=10">
+<style>
+header{padding:38px 0 26px}
+header .when{font-weight:700;color:var(--sub);margin-bottom:8px}
+header .lead{margin-top:14px}
+.merge{display:block;width:100%;max-width:520px;height:auto;margin:22px 0 4px}
+.merge text{font:700 15px "Zen Kaku Gothic New","Hiragino Sans",sans-serif}
+.who{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:10px 0 30px}
+.who p{margin-bottom:10px;font-weight:700}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{font-weight:700;font-size:16px;line-height:1.3;font-family:inherit;padding:12px 6px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.seg button[data-w=t][aria-pressed=true]{background:var(--tokyo-bg);border-color:var(--tokyo);color:var(--tokyo)}
+.seg button[data-w=j][aria-pressed=true]{background:var(--jkt-bg);border-color:var(--jkt);color:var(--jkt)}
+.waiting{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--both-bg);font-size:14.5px;line-height:1.6}
+.place{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:0 0 26px}
+.place figure{position:relative}
+.place figure img{aspect-ratio:16/10;object-fit:cover}
+.place figcaption{position:absolute;left:10px;bottom:10px;padding:3px 9px;border-radius:6px;background:rgba(13,23,28,.74);color:#fff;font-size:12.5px;line-height:1.5}
+.ship{font-size:14.5px;color:var(--sub);margin-bottom:6px}
+.days{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.days summary{padding:12px 0;font-weight:700;cursor:pointer}
+.days dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;padding:0 0 14px;font-size:15px;line-height:1.55}
+.days dt{color:var(--sub);white-space:nowrap}
+.body{padding:18px 18px 20px}
+.body h2{margin-bottom:2px}
+.pitch{font-weight:700;margin-bottom:12px}
+.do{list-style:none;margin-bottom:16px}
+.do li{padding:8px 0;border-top:1px solid var(--line);line-height:1.6}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:14px 0 14px;font-size:15px;line-height:1.6}
+.facts dt{color:var(--sub);white-space:nowrap}
+.facts dd b{font-size:19px;font-weight:900}
+.route{display:grid;grid-template-columns:auto minmax(44px,1fr) auto;align-items:center;gap:0 8px;font-size:13.5px;line-height:1.45}
+.route .from{display:grid;gap:12px}
+.route .from>span{display:block}
+.route svg{width:100%;height:84px}
+.route .to b{font-size:16px;color:var(--both);display:block}
+.vote{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:8px;margin-top:16px}
+.vote button{font-weight:700;font-size:15.5px;line-height:1.3;font-family:inherit;padding:14px 4px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+body[data-w=t] .vote button[aria-pressed=true]{background:var(--tokyo);border-color:var(--tokyo);color:#fff}
+body[data-w=j] .vote button[aria-pressed=true]{background:var(--jkt);border-color:var(--jkt);color:#fff}
+@media (prefers-color-scheme:dark){body .vote button[aria-pressed=true]{color:#0d171c!important}}
+.more{display:inline-block;margin-top:14px;font-weight:700}
+.bar{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom));z-index:5}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;margin:12px 0 26px}
+.panel:focus{outline:none}
+.panel h2{margin-bottom:8px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.res{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.res th,.res td{text-align:left;padding:10px 6px;border-top:1px solid var(--line);line-height:1.4}
+.res thead th{border-top:0;font-size:13.5px}
+.res td:nth-child(n+2),.res th:nth-child(n+2){width:28%;white-space:nowrap}
+.res tr.hit td{background:var(--both-bg);font-weight:700}
+.v0{color:var(--sub)}
+.next{margin:12px 0 0 1.3em}.next li{padding:4px 0}
+[hidden]{display:none!important}
+@media (min-width:780px){
+  .place figure img{aspect-ratio:2/1}
+  .body{padding:24px 28px 26px;display:grid;grid-template-columns:1fr 1fr;column-gap:36px;align-items:start}
+  .body>*{grid-column:1/-1}
+  .body>.do{grid-column:1;grid-row:4/6}
+  .body>.route{grid-column:2;grid-row:4}
+  .body>.facts{grid-column:2;grid-row:5}
+  .body>.more{justify-self:start}
+}
+</style>
+</head>
+<body data-w="t">
+<div class="wrap">
+  <header>
+    <p class="when num">2027年3月6日(土)〜15日(月)</p>
+    <h1>1週間、<br>船で過ごすなら</h1>
+    <svg class="merge" viewBox="0 0 520 104" role="img" aria-label="東京とジャカルタから別々に出発して、港の近くで合流する">
+      <path d="M78 24 C230 24 250 52 380 52" fill="none" stroke="var(--tokyo)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M108 82 C240 82 260 54 380 54" fill="none" stroke="var(--jkt)" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="392" cy="53" r="13" fill="var(--both)"/>
+      <text x="0" y="30" style="font-size:20px" fill="var(--tokyo)">東京</text><text x="0" y="89" style="font-size:20px" fill="var(--jkt)">ジャカルタ</text><text x="416" y="60" style="font-size:20px" fill="var(--both)">港</text>
+    </svg>
+    <p class="lead">3月6日に出て15日に帰れる船を3つ選びました。相手の答えは見えないようにして1人ずつ選び、最後に答え合わせします。</p>
+  </header>
+
+  <section class="who" id="who" aria-label="選ぶ人">
+    <p>いま選ぶのはどっち？</p>
+    <div class="seg"><button type="button" data-w="t">東京</button><button type="button" data-w="j">ジャカルタ</button></div>
+    <div class="waiting" id="waiting" hidden></div>
+  </section>
+
+  <main id="list"></main>
+
+  <section class="panel" id="handoff" hidden tabindex="-1">
+    <h2 id="hoTitle"></h2>
+    <p>答えは隠しました。相手が選び終わると、2人の結果が並びます。</p>
+    <div class="acts"><button class="btn" id="pass" type="button">このスマホを渡す</button><button class="btn ghost" id="send" type="button">リンクで送る</button><button class="btn ghost" id="redo" type="button">選び直す</button></div>
+    <p class="small" id="sendMsg" role="status" style="margin-top:12px"></p>
+  </section>
+
+  <section class="panel" id="result" hidden tabindex="-1">
+    <h2 id="resTitle"></h2>
+    <p id="resText"></p>
+    <table class="res"><thead><tr><th></th><th class="tk">東京</th><th class="jk">ジャカルタ</th></tr></thead><tbody id="resRows"></tbody></table>
+    <h3 id="nextTitle" style="margin-top:22px"></h3>
+    <ol class="next" id="next"></ol>
+    <div class="acts"><button class="btn" id="share" type="button">結果を送る</button><button class="btn ghost" id="reset" type="button">最初からやり直す</button></div>
+    <p class="small" id="shareMsg" role="status" style="margin-top:12px"></p>
+  </section>
+
+  <footer>
+    <p class="small">金額は2人分の総額（航空券・船・宿・食事・現地の遊び）。日程と、航空券と船の値段は2026年12月26日に調べたもので、宿・食事・現地の遊びは見積もりです。船は安いほうが窓のない部屋、高いほうが海の見える部屋です。値段と空室は毎日変わります。気温は例年の目安です。</p>
+    <p class="small" style="margin-top:10px">ドバイ発の船は、中東情勢で今シーズンの運航がほぼ中止されています。外務省も<a href="https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_042.html">アラブ首長国連邦の全土</a>に「不要不急の渡航は止めてください」（レベル2）を出しているので外しました。日本発は、2泊ほどの短い船か、3月17日に戻る船しか見つかりませんでした。</p>
+    <p class="small" style="margin-top:10px"><a href="./index.html">船が2〜4泊の案に戻る</a>　前に考えた行き先：<a href="./australia.html">オーストラリア</a>、<a href="./detail.html">7案の資料</a></p>
+    <p class="small" style="margin-top:10px">写真（Wikimedia Commons、縮小・トリミングして使用）：<a href="https://commons.wikimedia.org/wiki/File:MSC_World_Europa_in_Valletta_20251015.jpg">MSC World Europa</a> VynedJ（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）、<a href="https://commons.wikimedia.org/wiki/File:Havila_castor_Urke.jpg">Havila Castor</a> LasseAV（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）、<a href="https://commons.wikimedia.org/wiki/File:Star_of_the_Seas_(ship,_2025)_Departs_Port_Canaveral_(September_2026).jpg">Star of the Seas</a> Jack Adamenko（CC0）</p>
+  </footer>
+</div>
+<div class="bar" id="bar"><div class="wrap"><span class="num" id="count"></span><button class="btn" id="done" type="button" disabled>選び終わった</button></div></div>
+
+<script>
+const P=[
+ {id:"med",name:"地中海の大きい新造船",ship:"MSCワールドアジア　7泊",img:"ship_med",w:1100,h:820,alt:"マルタの港に停まる大型客船を後ろから見たところ。中央が吹き抜けになっている",cap:"写真は同じ型の姉妹船",pitch:"船が遊園地みたいで、朝起きると別の街",
+  todo:["海の上約50mに飛び出すブランコと、12階分を滑り降りるすべり台","屋根が閉まるプール、サウナ、雪の部屋のあるスパ（スパは有料）","ローマ、シチリア島、マルタ、バルセロナ、マルセイユに寄る"],
+  t:["3/6 8:30発","乗継1回 約17時間半"],j:["3/6 3:10発","乗継1回 約19時間"],meet:"ミラノ",when:"3/6の夕方に合流",
+  cost:"約90〜115万円",jet:"東京−8h、ジャカルタ−6h",temp:"昼14〜17℃くらい",catch_:"定員約6,700人で、人は多い。外のプールには寒い。ローマの街は港から片道1時間以上",
+  days:[["3/6 土","ミラノで合流して1泊"],["3/7 日","電車でジェノバへ。18:00出港"],["3/8 月","ローマの港 7:00〜18:00"],["3/9 火","シチリア島メッシーナ 12:00〜20:00"],["3/10 水","マルタ 9:00〜17:00"],["3/11 木","1日ずっと海の上"],["3/12 金","バルセロナ 8:00〜18:00"],["3/13 土","マルセイユ 8:00〜18:00"],["3/14 日","8:00にジェノバ着、夕方の便で帰国へ"],["3/15 月","東京19:30着、ジャカルタ18:10着"]],
+  link:["https://cruise.veltra.com/ja/cruise/MSC-AS20270307GOAGOA","この船の日程と料金（日本語）"],
+  next:["2人の旅券を開いて、氏名のつづりと有効期限を確認する","部屋を決めて、2人分の総額とキャンセル料を確認する（もう出港75日前を切っていて、取り消すと25%かかる）","船と航空券を同じ日に予約する","ミラノの宿と、行きたい街の入場券を予約する"]},
+ {id:"no",name:"ノルウェー、オーロラの海",ship:"ハビラの沿岸船　4泊＋トロムソ2泊",img:"ship_no",w:1100,h:867,alt:"切り立った山に囲まれたフィヨルドに浮かぶ紺と白の船",cap:"写真は9月。3月は山に雪がある時期",pitch:"雪の山とフィヨルドを眺めながら北へ",
+  todo:["デッキの湯船に浸かって雪山を見る。サウナもある","夜はオーロラ待ち。出たら船が知らせてくれる","降りたあとトロムソで犬ぞりと、陸からのオーロラ探し"],
+  t:["3/6 13:35発","乗継1回 約17時間"],j:["3/6 3:10発","乗継1回 約19時間"],meet:"オスロ",when:"3/6の夜に合流",
+  cost:"約120〜160万円",jet:"東京−8h、ジャカルタ−6h",temp:"海沿いは昼0〜5℃、夜は氷点下",catch_:"船の中に遊ぶ施設はほとんどない。揺れる日がある。オーロラは天気と運しだい",
+  days:[["3/6 土","オスロで合流して1泊"],["3/7 日","国内線でベルゲンへ。街を歩いて20:30出港"],["3/8 月","オーレスン 9:45〜20:00"],["3/9 火","トロンハイム 9:45〜12:45"],["3/10 水","北極圏に入る。夜はロフォーテン諸島"],["3/11 木","14:15にトロムソで下船、泊まる"],["3/12 金","犬ぞり、夜はオーロラ。もう1泊"],["3/13 土","昼の便でオスロへ、1泊"],["3/14 日","それぞれ帰国便へ"],["3/15 月","東京11:45着、ジャカルタ18:10着"]],
+  link:["https://www.havilavoyages.com/en/voyages/bergen-tromso","この船の日程と料金（英語）"],
+  next:["2人の旅券を開いて、氏名のつづりと有効期限を確認する","3/7ベルゲン発の空室と、部屋ごとの総額を確認する","船と航空券を同じ日に予約する","オスロとトロムソの宿、犬ぞりとオーロラツアーを予約する"]},
+ {id:"ca",name:"カリブ海の世界最大級",ship:"スター・オブ・ザ・シーズ　7泊",img:"ship_ca",w:1100,h:619,alt:"港を出ていくスター・オブ・ザ・シーズ。船首にガラスのドームがある",cap:"",pitch:"プールとすべり台で、毎日遊びきる",
+  todo:["大型ウォータースライダー6本とプール7つ","船会社の島で1日まるごと海遊び","セント・トーマス島とセント・マーチン島に寄る"],
+  t:["3/6 17:15発","乗継1回 約18時間"],j:["3/6 3:10発","乗継2回 約34時間"],meet:"オーランド",when:"3/6の深夜に合流",
+  cost:"約125〜150万円",jet:"東京−14h、ジャカルタ−12h",temp:"昼25〜29℃くらい",catch_:"2月のインドネシアと同じ暖かい海。ジャカルタからは遠く、帰りは3/16着になる。アメリカのESTAが必要",
+  days:[["3/6 土","オーランドで合流して1泊"],["3/7 日","車で港へ。16:30出港"],["3/8 月","船会社の島ココケイ 7:00〜16:00"],["3/9 火","1日ずっと海の上"],["3/10 水","セント・トーマス島 12:30〜20:00"],["3/11 木","セント・マーチン島 8:00〜17:00"],["3/12 金","1日ずっと海の上"],["3/13 土","1日ずっと海の上"],["3/14 日","6:00に帰港、帰国便へ"],["3/15 月","東京着。ジャカルタは3/16 10:00着"]],
+  link:["https://cruiseinsider.com/itinerary/7-night-eastern-caribbean-and-perfect-day-cruise/471985/1556782","この船の日程と料金（英語）"],
+  next:["2人の旅券を開いて、氏名のつづりと有効期限を確認する","ジャカルタに3/16着で大丈夫か確認する","船の総額を確認して、船と航空券を同じ日に予約する","2人ともESTAを申請する"]}
+];
+const L=["今回はなし","あり","行きたい"], N={t:"東京",j:"ジャカルタ"}, KEY="trip2027-ship-v1", $=s=>document.querySelector(s);
+let S={w:"t",t:{},j:{},locked:null}; // locked: 先に選び終わった側
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.t&&x.j)S=x}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const full=w=>P.every(p=>S[w][p.id]!==undefined), other=w=>w==="t"?"j":"t";
+// 選択を短い文字列にする（ぱっと見で読めない程度に崩すだけ）
+const enc=w=>w+P.map((p,i)=>"kmrsvwxyz"[(S[w][p.id]+i*2)%9]).join("");
+function dec(s){if(!/^[tj][kmrsvwxyz]{3}$/.test(s||""))return null;const o={};for(let i=0;i<P.length;i++){const v=("kmrsvwxyz".indexOf(s[i+1])-i*2+18)%9;if(v>2)return null;o[P[i].id]=v}return{w:s[0],o}}
+(function(){const h=new URLSearchParams(location.hash.slice(1)),a=dec(h.get("a")),b=dec(h.get("b"));
+ if(a&&b&&a.w!==b.w){S={w:"t",t:{},j:{},locked:null};S[a.w]=a.o;S[b.w]=b.o;S.done=true;save()}
+ else if(a){S[a.w]=a.o;S.locked=a.w;S.w=other(a.w);S.done=false;save()}
+ if(a)history.replaceState(null,"",location.pathname)})();
+
+$("#list").innerHTML=P.map(p=>`<article class="place" id="${p.id}"><figure><img src="./img/${p.img}.jpg" alt="${p.alt}" width="${p.w}" height="${p.h}">${p.cap?`<figcaption>${p.cap}</figcaption>`:""}</figure><div class="body">
+<h2>${p.name}</h2><p class="ship">${p.ship}</p><p class="pitch">${p.pitch}</p>
+<ul class="do">${p.todo.map(x=>`<li>${x}</li>`).join("")}</ul>
+<div class="route"><div class="from"><span><span class="tk">東京</span> <span class="num">${p.t[0]}</span><br>${p.t[1]}</span><span><span class="jk">ジャカルタ</span> <span class="num">${p.j[0]}</span><br>${p.j[1]}</span></div>
+<svg viewBox="0 0 100 84" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C55 14 45 41 98 41" fill="none" stroke="var(--tokyo)" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M2 70 C55 70 45 43 98 43" fill="none" stroke="var(--jkt)" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+<div class="to"><b>${p.meet}</b>${p.when}</div></div>
+<dl class="facts"><dt>2人で</dt><dd class="num"><b>${p.cost}</b></dd><dt>時差</dt><dd>${p.jet}</dd><dt>気温</dt><dd class="num">${p.temp}</dd><dt>気になる点</dt><dd>${p.catch_}</dd></dl>
+<details class="days"><summary>10日間の流れ</summary><dl>${p.days.map(d=>`<dt class="num">${d[0]}</dt><dd class="num">${d[1]}</dd>`).join("")}</dl></details>
+<div class="vote" role="group" aria-label="${p.name}をどう思う？">${[2,1,0].map(v=>`<button type="button" data-id="${p.id}" data-v="${v}">${L[v]}</button>`).join("")}</div>
+<a class="more" href="${p.link[0]}" target="_blank" rel="noopener">${p.link[1]}</a></div></article>`).join("");
+
+function draw(){
+ const w=S.w,n=P.filter(p=>S[w][p.id]!==undefined).length,ho=!S.done&&S.locked===w,res=!!S.done;
+ document.body.dataset.w=w;
+ document.querySelectorAll(".seg button").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.w===w);b.disabled=false});
+ document.querySelectorAll(".vote button").forEach(b=>b.setAttribute("aria-pressed",S[w][b.dataset.id]===+b.dataset.v));
+ $("#who").hidden=$("#list").hidden=$("#bar").hidden=ho||res; $("#handoff").hidden=!ho; $("#result").hidden=!res;
+ const o=S.locked&&S.locked!==w; $("#waiting").hidden=!o; if(o)$("#waiting").textContent=`${N[S.locked]}はもう選び終わっています。3つ選ぶと、2人の答えが並びます。`;
+ $(".seg").hidden=!!o; $("#who p").textContent=o?`${N[w]}の番です`:"いま選ぶのはどっち？";
+ $("#count").textContent=`${N[w]}　${n} / ${P.length}`; $("#done").disabled=n<P.length; $("#done").textContent=o?"答え合わせする":"選び終わった";
+ if(ho)$("#hoTitle").textContent=`${N[w]}の分は終わり。次は${N[other(w)]}`;
+ if(res)drawResult();
+}
+function drawResult(){
+ const r=P.map(p=>({p,t:S.t[p.id],j:S.j[p.id]})).map(x=>({...x,s:Math.min(x.t,x.j)*10+x.t+x.j})).sort((a,b)=>b.s-a.s);
+ const best=r.filter(x=>x.t===2&&x.j===2), ok=r.filter(x=>Math.min(x.t,x.j)>=1), names=a=>a.map(x=>x.p.name).join("、");
+ let hit=[];
+ if(best.length){hit=best;$("#resTitle").textContent=best.length===1?`2人とも行きたいのは、${names(best)}`:`2人とも行きたいのは${best.length}つ`;$("#resText").textContent=best.length===1?"決まりでよさそうです。":`${names(best)}。気になる点を見比べて1つにします。`}
+ else if(ok.length){hit=ok.filter(x=>x.s===ok[0].s);$("#resTitle").textContent=`いちばん近いのは、${names(hit)}`;$("#resText").textContent="「行きたい」は重なりませんでしたが、どちらも反対していません。"}
+ else{$("#resTitle").textContent="今回は重なりませんでした";$("#resText").textContent="お互いの「行きたい」を1つずつ出して、どこに惹かれたかを話すところからです。"}
+ const h=new Set(hit.map(x=>x.p.id));
+ $("#resRows").innerHTML=r.map(x=>`<tr class="${h.has(x.p.id)?"hit":""}"><td>${x.p.name}</td><td class="v${x.t}">${L[x.t]}</td><td class="v${x.j}">${L[x.j]}</td></tr>`).join("");
+ $("#next").hidden=$("#nextTitle").hidden=!hit.length;
+ if(hit.length){$("#nextTitle").textContent=`${hit[0].p.name}にするなら、この順番で`;$("#next").innerHTML=hit[0].p.next.map(x=>`<li>${x}</li>`).join("")}
+}
+async function send(hash,text,msg){
+ const url=location.origin+location.pathname+"#"+hash;
+ if(navigator.share&&matchMedia("(pointer:coarse)").matches){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
+ try{await navigator.clipboard.writeText(url);msg.textContent="リンクをコピーしました。LINEに貼って送ってください。"}catch(e){msg.textContent=url}
+}
+function go(el){draw();el.focus({preventScroll:true});el.scrollIntoView({block:"start"})}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.id){S[S.w][b.dataset.id]=+b.dataset.v;save();draw()}
+ else if(b.dataset.w){S.w=b.dataset.w;save();draw()}});
+$("#done").onclick=()=>{if(!full(S.w))return;if(S.locked&&S.locked!==S.w&&full(S.locked)){S.done=true;save();go($("#result"))}else{S.locked=S.w;save();go($("#handoff"))}};
+$("#pass").onclick=()=>{S.w=other(S.locked);save();draw();scrollTo(0,0)};
+$("#redo").onclick=()=>{S.locked=null;save();draw();scrollTo(0,0)};
+$("#send").onclick=()=>send("a="+enc(S.locked),"新婚旅行の船、3つから選んでみて。選び終わったら2人の答えが並びます。",$("#sendMsg"));
+$("#share").onclick=()=>send("a="+enc("t")+"&b="+enc("j"),"新婚旅行、2人の答え合わせの結果",$("#shareMsg"));
+$("#reset").onclick=()=>{S={w:"t",t:{},j:{},locked:null};save();draw();scrollTo(0,0)};
+draw();
+</script>
+</body>
+</html>
